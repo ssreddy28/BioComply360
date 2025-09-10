@@ -1,0 +1,42 @@
+Title: Laboratory Sample Handling SOP
+
+Version: 1.0  
+Effective Date: 2025-08-15  
+Department: Molecular Biology Lab  
+Prepared by: Dr. Jane Doe
+
+Objective:
+To outline the procedures for receiving, storing, and disposing of biological samples in the laboratory.
+
+Scope:
+This SOP applies to all personnel handling biological samples in the Molecular Biology Lab.
+
+Responsibilities:
+- Lab technicians are responsible for logging and storing samples.
+- Supervisors ensure proper disposal procedures are followed.
+
+Procedure:
+1. Receiving Samples
+   - Verify sample labels and log them into the digital tracking system.
+   - Assign a unique sample ID.
+
+2. Storage
+   - Place samples in designated refrigerators or freezers.
+   - Ensure temperature logs are maintained.
+
+3. Handling
+   - Wear gloves and lab coats during sample handling.
+   - Avoid direct contact with biological material.
+
+4. Disposal
+   - Dispose of samples in biohazard bins.
+   - Follow local regulations for biological waste.
+
+Notes:
+- This SOP does not include biosafety training requirements.
+- Contamination control protocols are not covered in this document.
+- Emergency response procedures are handled separately.
+
+Approval:
+Signature: ___________________  
+Date: _______________________

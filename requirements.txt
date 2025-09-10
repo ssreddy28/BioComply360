@@ -1,0 +1,12 @@
+langchain
+langchain-community
+openai
+chromadb
+beautifulsoup4
+requests
+pypdf
+python-docx
+streamlit
+sentence-transformers
+python-dotenv
+langchain-openai
