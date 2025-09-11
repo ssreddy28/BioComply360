@@ -1,4 +1,6 @@
 # BioComply360 – Agents Module
+Biotechnology Compliance Analysis Engine
+This project analyzes biotech SOPs for compliance gaps using ISO standards and LangChain agents.
 
 This directory contains the core agents responsible for document ingestion, compliance checking, gap detection, and report generation within the BioComply360 platform. These agents work together to automate the analysis of compliance documents and generate actionable insights.
 
@@ -19,6 +21,10 @@ This directory contains the core agents responsible for document ingestion, comp
 
 To use these agents, ensure you have the necessary dependencies installed and integrate them into the main BioComply360 pipeline.
 
-```bash
-# Example: Running the compliance checker
-python agents/compliance_checker.py
+Setup
+python -m venv biotech_env
+source biotech_env/bin/activate
+pip install -r requirements.txt
+export OPENAI_API_KEY="your-key-here"
+
+python main.py
